@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160e16">
+  <title>Entre Versos e Sentimentos</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #160e16;
+      color: #f8e8e8;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .hero {
+      min-height: 480px;
+      padding: 75px 22px 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: radial-gradient(ellipse at 50% 35%, #633044 0%, #291522 48%, #160e16 100%);
+    }
+    .rose { color: #e8a4b5; }
+    .hero-symbol { font-size: 38px; margin-bottom: 22px; }
+    .eyebrow {
+      font: 11px Arial, sans-serif;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: #e8a4b5;
+    }
+    h1 {
+      font-size: clamp(42px, 8vw, 68px);
+      line-height: 1.08;
+      font-weight: normal;
+      font-style: italic;
+      margin: 22px 0;
+    }
+    .divider {
+      width: 65px;
+      height: 1px;
+      background: #b77b8d;
+      margin: 22px auto;
+    }
+    .poem {
+      font-style: italic;
+      line-height: 1.9;
+      color: #f2dce3;
+    }
+    .hero .poem { max-width: 520px; font-size: 17px; }
+    .heart { animation: beat 1.5s infinite; font-size: 27px; margin-top: 28px; }
+    @keyframes beat { 50% { transform: scale(1.2); } }
+    main { max-width: 760px; margin: auto; padding: 55px 20px; }
+    h2 { font-size: 29px; font-weight: normal; font-style: italic; text-align: center; }
+    .subtitle {
+      text-align: center;
+      color: #e8a4b5;
+      font: 10px Arial, sans-serif;
+      letter-spacing: 3px;
+      margin: 12px 0 30px;
+    }
+    .cards { display: grid; gap: 18px; }
+    .poetry-card {
+      background: #291a27;
+      border: 1px solid #714354;
+      border-radius: 15px;
+      padding: 27px 24px;
+      text-align: center;
+    }
+    .quote { color: #e8a4b5; font-size: 27px; margin-bottom: 10px; }
+    .poetry-card p { margin: 0; }
+    .end-heart { color: #e8a4b5; margin-top: 15px; }
+    .generator { text-align: center; margin: 65px 0 45px; }
+    button {
+      border: 0;
+      background: #a34f69;
+      color: white;
+      border-radius: 30px;
+      padding: 13px 25px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: transform .2s, background .2s;
+    }
+    button:hover { background: #bd6681; transform: translateY(-2px); }
+    button:focus-visible { outline: 2px solid #f2dce3; outline-offset: 4px; }
+    #love-verse { min-height: 125px; display: flex; align-items: center; justify-content: center; margin-bottom: 22px; }
+    .closing { text-align: center; padding: 25px 5px 45px; }
+    .closing p { max-width: 550px; margin: auto; }
+    footer {
+      border-top: 1px solid #593443;
+      padding: 22px 12px;
+      text-align: center;
+      color: #e8a4b5;
+      font: 10px Arial, sans-serif;
+      letter-spacing: 3px;
+    }
+    @media (min-width: 650px) {
+      .cards { grid-template-columns: 1fr; }
+      main { padding-left: 30px; padding-right: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-symbol rose">♡</div>
+    <div class="eyebrow">Um universo de sentimentos</div>
+    <h1>Entre versos<br>e sentimentos</h1>
+    <div class="divider"></div>
+    <p class="poem">"Existem pessoas que chegam como poesia e transformam até os dias mais comuns em versos inesquecíveis."</p>
+    <div class="heart rose">♥</div>
+    <div class="eyebrow" style="margin-top:28px">Feito de amor, para o amor</div>
+  </header>
+
+  <main>
+    <section aria-labelledby="versos-title">
+      <h2 id="versos-title">Pequenos versos de amor</h2>
+      <p class="subtitle">PALAVRAS QUE O CORAÇÃO ESCREVE</p>
+      <div class="cards">
+        <article class="poetry-card">
+          <div class="quote">❝</div>
+          <p class="poem">Se amar fosse escrever, você seria minha poesia favorita, aquela que eu leria mil vezes sem nunca me cansar.</p>
+          <div class="end-heart">♡</div>
+        </article>
+        <article class="poetry-card">
+          <div class="quote">❝</div>
+          <p class="poem">Não quero um amor perfeito, quero um amor verdadeiro. Daqueles que abraçam a alma e fazem o coração encontrar seu lar.</p>
+          <div class="end-heart">♡</div>
+        </article>
+        <article class="poetry-card">
+          <div class="quote">❝</div>
+          <p class="poem">No meio de tantos caminhos, meu coração escolheria o seu. Porque até o destino parece mais bonito quando é ao seu lado.</p>
+          <div class="end-heart">♡</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="generator" aria-labelledby="generator-title">
+      <p class="subtitle">UMA POESIA PARA VOCÊ</p>
+      <h2 id="generator-title">Palavras do coração</h2>
+      <div id="love-verse" class="poetry-card poem" aria-live="polite">"Você é aquele acaso bonito que minha alma escolheria encontrar em todas as vidas."</div>
+      <button id="new-verse" type="button">✧ Outra poesia ✧</button>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="closing">
+      <div class="rose" style="font-size:36px;margin-bottom:15px">♡</div>
+      <h2>E se o amor fosse infinito?</h2>
+      <p class="poem">Eu ainda escolheria você. Em cada página, em cada verso, em cada recomeço. Porque algumas histórias não foram feitas para terminar, mas para serem sentidas eternamente.</p>
+      <p class="rose" style="font:10px Arial,sans-serif;letter-spacing:4px;margin-top:28px">COM AMOR, SEMPRE.</p>
+    </section>
+  </main>
+
+  <footer>♡ UM CORAÇÃO CHEIO DE POESIA ♡</footer>
+
+  <script>
+    const verses = [
+      '"Seu sorriso é o lugar onde meus pensamentos gostam de morar."',
+      '"Se o mundo fosse feito de instantes, eu escolheria passar todos eles com você."',
+      '"Você não é apenas parte da minha história, é o verso mais bonito que já escrevi."',
+      '"Meu coração não conhece mapas, mas sempre encontra o caminho até você."',
+      '"Há milhões de estrelas no céu, mas nenhuma ilumina meus dias como seu olhar."',
+      '"Se eu pudesse guardar um momento para sempre, seria qualquer instante ao seu lado."',
+      '"Amar você é descobrir que a felicidade também pode ter nome, voz e abraço."'
+    ];
+
+    let previous = -1;
+    document.getElementById('new-verse').addEventListener('click', () => {
+      let next;
+      do {
+        next = Math.floor(Math.random() * verses.length);
+      } while (next === previous);
+      previous = next;
+      document.getElementById('love-verse').textContent = verses[next];
+    });
+  </script>
+</body>
+</html>
